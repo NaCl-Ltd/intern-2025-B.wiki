@@ -1,9 +1,9 @@
 # 概要 
 - GET編
     - viewを知る
-    - 実践：https://github.com/NaCl-Ltd/intern-2025-A/issues/1
+    - 実践：https://github.com/NaCl-Ltd/intern-2025-B/issues/1
 - POST編
-    - 実践：https://github.com/NaCl-Ltd/intern-2025-A/issues/2
+    - 実践：https://github.com/NaCl-Ltd/intern-2025-B/issues/2
 
 # railsとは
 - Rubyを使用したWebアプリ向けフレームワーク
